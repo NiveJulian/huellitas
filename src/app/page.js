@@ -245,7 +245,7 @@ export default function Home() {
           <div className="hero-overlay"></div>
           <div className="hero-content">
             <span className="hero-tag">🐾 Sorteo benéfico</span>
-            <h1>Ayudá a los perros de <span>Huellitas</span></h1>
+            <h1>Ayudá al refugio <span>Huellitas</span></h1>
             <p className="hero-sub">Cada número que comprás va directo al cuidado del refugio: alimento, veterinaria y amor.</p>
           </div>
         </div>
@@ -560,7 +560,7 @@ export default function Home() {
         <p>
           Organiza <strong>Huellitas Refugio Canino</strong>
           <br />
-          Todo lo recaudado va directo al cuidado de los perros.
+          Todo lo recaudado va directo al sostenimiento del refugio.
         </p>
       </footer>
     </>
