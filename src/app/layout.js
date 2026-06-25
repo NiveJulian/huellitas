@@ -9,8 +9,8 @@ const nunito = Nunito({
 });
 
 export const metadata = {
-  title: "Sorteo Huellitas · Refugio Canino",
-  description: "Participá de nuestro sorteo a beneficio. Todo lo recaudado va directo al sostenimiento de Huellitas Refugio Canino.",
+  title: "Sorteo Corazón Animal · Refugio Canino",
+  description: "Participá de nuestro sorteo a beneficio. Todo lo recaudado va directo al sostenimiento de Corazón Animal Refugio Canino.",
 };
 
 export const viewport = {

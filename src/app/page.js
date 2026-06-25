@@ -241,11 +241,11 @@ export default function Home() {
     <>
       <header className="hero">
         <div className="hero-img-wrap">
-          <img src="/hero.jpg" alt="Sorteo Huellitas Banner" />
+          <img src="/hero.jpg" alt="Sorteo Corazón Animal Banner" />
           <div className="hero-overlay"></div>
           <div className="hero-content">
             <span className="hero-tag">🐾 Sorteo benéfico</span>
-            <h1>Ayudá al refugio <span>Huellitas</span></h1>
+            <h1>Ayudá al refugio <span>Corazón Animal</span></h1>
             <p className="hero-sub">Cada número que comprás va directo al cuidado del refugio: alimento, veterinaria y amor.</p>
           </div>
         </div>
@@ -257,7 +257,7 @@ export default function Home() {
         </div>
         <div className="prize-detail">
           <div className="pd-label">Gran Premio</div>
-          <div className="pd-name">Orden de Compra por $50.000 + Canasta de Regalos</div>
+          <div className="pd-name">Remera original de Argentina</div>
           <div className="pd-price">Valor de la rifa: ${fmt(PRICE)}</div>
         </div>
       </section>
@@ -558,7 +558,7 @@ export default function Home() {
       <footer className="footer">
         <div className="paw-row">🐾 🐾 🐾</div>
         <p>
-          Organiza <strong>Huellitas Refugio Canino</strong>
+          Organiza <strong>Corazón Animal Refugio Canino</strong>
           <br />
           Todo lo recaudado va directo al sostenimiento del refugio.
         </p>
